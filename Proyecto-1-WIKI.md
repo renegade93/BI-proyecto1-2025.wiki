@@ -9,7 +9,7 @@ Este repositorio contiene los materiales y resultados del **Proyecto 1** de la m
 - 📖 [Descripción del Laboratorio](./Proyecto_1_analitica_de_textos.pdf)  
   Documento oficial con los objetivos, instrucciones y rúbrica del proyecto.  
 
-- 📑 [Informe en PDF](./Etapa_1.pdf)  
+- 📑 [Etapa 1 - Informe en PDF](../blob/main/etapa1.pdf)
   Versión final del informe entregado por el grupo.  
 
 - 📓 [Notebook Jupyter](./Proyecto_p1.ipynb)  
