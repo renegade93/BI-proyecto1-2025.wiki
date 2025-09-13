@@ -6,13 +6,13 @@ Este repositorio contiene los materiales y resultados del **Proyecto 1** de la m
 
 ## 📂 Recursos del Proyecto
 
-- 📖 [Descripción del Laboratorio](./Proyecto_1_analitica_de_textos.pdf)  
+- 📖 [Descripción del Laboratorio](../blob/main/docs/enunciado.pdf)
   Documento oficial con los objetivos, instrucciones y rúbrica del proyecto.  
 
-- 📑 [Etapa 1 - Informe en PDF](../blob/main/etapa1.pdf)
-  Versión final del informe entregado por el grupo.  
+- 📑 [Informe en PDF](../blob/main/Etapa_1.pdf)
+   Versión final del informe entregado por el grupo.  
 
-- 📓 [Notebook Jupyter](./Proyecto_p1.ipynb)  
+- 📓 [Notebook Jupyter](../blob/main/Proyecto_p1.ipynb)  
   Contiene todo el proceso de preparación de datos, modelado y evaluación de algoritmos.  
 
 
@@ -24,7 +24,7 @@ Este repositorio contiene los materiales y resultados del **Proyecto 1** de la m
 ## 👥 Integrantes del grupo
 - Carlos Diaz
 - Juan Esteban Quiroga
-- Nombre C  
+- Andres Ortiz
 
 ---
 
