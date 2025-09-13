@@ -13,8 +13,10 @@ Este repositorio contiene los materiales y resultados del **Proyecto 1** de la m
    Versión final del informe entregado por el grupo.  
 
 - 📓 [Notebook Jupyter](../blob/main/Proyecto_p1.ipynb)  
-  Contiene todo el proceso de preparación de datos, modelado y evaluación de algoritmos.  
+   Contiene todo el proceso de preparación de datos, modelado y evaluación de algoritmos.  
 
+- 📓 [CanvasML](../blob/main/docs/CanvasML.pdf)  
+  Documento con el CanvasML  
 
 - 🎥 [Video en YouTube](https://www.youtube.com/watch?v=XXXXXXXX)  
   Presentación de resultados y demo de la aplicación.  
