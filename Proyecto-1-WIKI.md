@@ -7,19 +7,24 @@ Este repositorio contiene los materiales y resultados del **Proyecto 1** de la m
 ## 📂 Recursos del Proyecto
 
 - 📖 [Descripción del Laboratorio](../blob/main/docs/enunciado.pdf)
-  Documento oficial con los objetivos, instrucciones y rúbrica del proyecto.  
+
+   Documento oficial con los objetivos, instrucciones y rúbrica del proyecto.  
 
 - 📑 [Informe en PDF](../blob/main/Etapa_1.pdf)
+   
    Versión final del informe entregado por el grupo.  
 
 - 📓 [Notebook Jupyter](../blob/main/Proyecto_p1.ipynb)  
-   Contiene todo el proceso de preparación de datos, modelado y evaluación de algoritmos.  
+   
+    Contiene todo el proceso de preparación de datos, modelado y evaluación de algoritmos.  
 
 - 📓 [CanvasML](../blob/main/docs/CanvasML.pdf)  
-  Documento con el CanvasML  
+  
+    Documento con el CanvasML  
 
 - 🎥 [Video en YouTube](https://www.youtube.com/watch?v=XXXXXXXX)  
-  Presentación de resultados y demo de la aplicación.  
+    
+    Presentación de resultados y demo de la aplicación.  
 
 ---
 
