@@ -10,7 +10,7 @@ Este repositorio contiene los materiales y resultados del **Proyecto 1** de la m
 
    Documento oficial con los objetivos, instrucciones y rúbrica del proyecto.  
 
-- 📑 [Informe en PDF](../blob/main/Etapa_1.pdf)
+- 📑 [Informe en PDF](../blob/main/docs/Etapa_1.pdf)
    
    Versión final del informe entregado por el grupo.  
 
