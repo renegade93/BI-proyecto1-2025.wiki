@@ -22,6 +22,10 @@ Este repositorio contiene los materiales y resultados del **Proyecto 1** de la m
   
     Documento con el CanvasML  
 
+- 📓 [Predicciones Definitivas](../blob/main/predicciones_definitivas_grupo_16.xlsx)  
+  
+    Excel con predicciones definitivas  
+
 - 🎥 [Video en YouTube](https://www.youtube.com/watch?v=XXXXXXXX)  
     
     Presentación de resultados y demo de la aplicación.  
