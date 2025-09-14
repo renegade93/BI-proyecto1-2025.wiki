@@ -26,7 +26,7 @@ Este repositorio contiene los materiales y resultados del **Proyecto 1** de la m
   
     Excel con predicciones definitivas  
 
-- 🎥 [Video en YouTube](https://www.youtube.com/watch?v=XXXXXXXX)  
+- 🎥 [Video en YouTube](https://youtu.be/UfCBo99GxwU)  
     
     Presentación de resultados y demo de la aplicación.  
 
