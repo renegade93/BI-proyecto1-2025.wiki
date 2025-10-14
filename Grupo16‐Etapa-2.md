@@ -12,6 +12,10 @@ El informe completo de la Etapa 2 se encuentra en:
 Informe/Informe_Etapa2.pdf
 ```
 
+### Video en YouTube con resultados
+
+[![Proyecto1-Etapa2-Grupo16](https://img.youtube.com/vi/ULybEREooFY/0.jpg)](https://www.youtube.com/watch?v=ULybEREooFY)
+
 Incluye:
 
 - Comparación entre el modelo base y el modelo reentrenado con aumentación.  
