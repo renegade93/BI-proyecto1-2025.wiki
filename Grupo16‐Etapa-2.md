@@ -9,7 +9,7 @@ En esta etapa se extendió el proyecto mediante técnicas de **aumentación de d
 El informe completo de la Etapa 2 se encuentra en:
 
 ```
-Informe/Informe_Etapa2.pdf
+Informe/main.pdf
 ```
 
 ### Video en YouTube con resultados
